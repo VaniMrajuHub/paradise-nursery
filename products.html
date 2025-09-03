@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Paradise Nursery · Plants</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script defer src="js/common.js?v=3"></script>
+<script defer src="js/data.js?v=3"></script>
+<script defer src="js/products.js?v=3"></script>
+</head>
+<body>
+<nav class="nav">
+  <div class="inner container">
+    <a class="brand" href="index.html">
+      <span class="logo"></span>
+      <span>Paradise Nursery</span>
+    </a>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html">Plants</a></li>
+      <li>
+        <a class="cart-link" href="cart.html" aria-label="Cart">
+          <span>🛒</span>
+          <span id="cart-count">0</span>
+        </a>
+      </li>
+    </ul>
+  </div>
+</nav>
+<main id="product-root" style="padding:1rem 0"></main>
+<footer>© <span id="y"></span> Paradise Nursery</footer>
+<script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+</body>
+</html>

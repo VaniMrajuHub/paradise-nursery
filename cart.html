@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Paradise Nursery · Cart</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script defer src="js/common.js"></script>
+  <script defer src="js/cart.js"></script>
+</head>
+<body>
+<nav class="nav">
+  <div class="inner container">
+    <a class="brand" href="index.html">
+      <span class="logo"></span>
+      <span>Paradise Nursery</span>
+    </a>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html">Plants</a></li>
+      <li>
+        <a class="cart-link" href="cart.html" aria-label="Cart">
+          <span>🛒</span>
+          <span id="cart-count">0</span>
+        </a>
+      </li>
+    </ul>
+  </div>
+</nav>
+<main class="container" style="padding-top:1rem">
+  <h2 class="h-section">Your Cart</h2>
+  <div id="empty-state" class="empty">Your cart is empty. <a href="products.html">Start shopping →</a></div>
+  <div id="filled-state" style="display:none">
+    <table id="cart-table" class="cart-table">
+      <thead>
+        <tr><th>Item</th><th>Details</th><th>Qty</th><th>Total</th><th></th></tr>
+      </thead>
+      <tbody id="cart-body"></tbody>
+    </table>
+    <div class="cart-summary">
+      <div><strong>Grand Total:</strong> <span id="cart-total">$0.00</span></div>
+      <div style="flex:1"></div>
+      <a class="btn secondary" href="products.html">Continue Shopping</a>
+      <button id="btn-checkout" class="btn">Checkout</button>
+    </div>
+  </div>
+</main>
+<footer>© <span id="y"></span> Paradise Nursery</footer>
+<script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+</body>
+</html>
